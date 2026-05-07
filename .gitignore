@@ -1,0 +1,4 @@
+face_env/
+face_data.pkl
+__pycache__/
+*.pyc
